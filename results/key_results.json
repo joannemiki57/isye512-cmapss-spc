@@ -1,0 +1,98 @@
+{
+ "phase1_cycles": 30,
+ "sensors_used": [
+  "s2",
+  "s3",
+  "s4",
+  "s7",
+  "s11",
+  "s12",
+  "s15",
+  "s17",
+  "s20",
+  "s21"
+ ],
+ "sensor_direction": {
+  "s2": 1.0,
+  "s3": 1.0,
+  "s4": 1.0,
+  "s7": -1.0,
+  "s11": 1.0,
+  "s12": -1.0,
+  "s15": 1.0,
+  "s17": 1.0,
+  "s20": -1.0,
+  "s21": -1.0
+ },
+ "hi_sigma_from_mr": 0.3296,
+ "train_engines": 100,
+ "life_min": 128,
+ "life_median": 199.0,
+ "life_max": 362,
+ "simulated_arl0_one_sided": {
+  "Shewhart I (3 sigma)": 740,
+  "Xbar n=5": 3654,
+  "CUSUM k=0.5 h=5": 952,
+  "EWMA lambda=0.2 L=3": 1057,
+  "EWMA lambda=0.1 L=2.7": 745
+ },
+ "hi_mean_by_life_decile": [
+  -0.03,
+  0.16,
+  0.51,
+  1.07,
+  1.73,
+  2.72,
+  4.16,
+  6.27,
+  9.4,
+  14.26
+ ],
+ "share_engines_rising_in_first_half": 1.0,
+ "action_limit_sigma": 6.25,
+ "action_limit_as_minitab_L": 18.75,
+ "train_action_median_lead": 42.0,
+ "test_action": {
+  "engines_alarmed": 31,
+  "true_lead_min": 23.0,
+  "true_lead_median": 47.0,
+  "rul_le_20_caught": "16/16",
+  "rul_gt_125_alarmed": "0/11",
+  "rul_gt_100_alarmed": "0/33",
+  "classification": {
+   "needs maintenance = true RUL <= 20": {
+    "TP": 16,
+    "FN": 0,
+    "FP": 15,
+    "TN": 69,
+    "accuracy": 0.85
+   },
+   "needs maintenance = true RUL <= 30": {
+    "TP": 24,
+    "FN": 1,
+    "FP": 7,
+    "TN": 68,
+    "accuracy": 0.92
+   },
+   "needs maintenance = true RUL <= 40": {
+    "TP": 27,
+    "FN": 1,
+    "FP": 4,
+    "TN": 68,
+    "accuracy": 0.95
+   },
+   "needs maintenance = true RUL <= 60": {
+    "TP": 31,
+    "FN": 8,
+    "FP": 0,
+    "TN": 61,
+    "accuracy": 0.92
+   }
+  }
+ },
+ "weibull": {
+  "shape_beta": 4.41,
+  "scale_eta": 225.0,
+  "B10": 135.1
+ }
+}

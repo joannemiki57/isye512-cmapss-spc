@@ -1,0 +1,22 @@
+sensor,name,std,corr_with_cycle,share_engines_same_trend,distinct_values,used,reason,direction
+s1,T2 fan inlet temp,0.0,0.0,0.0,1,False,constant or near constant,
+s2,T24 LPC outlet temp,0.5001,0.55,1.0,310,True,used,increases
+s3,T30 HPC outlet temp,6.1311,0.544,1.0,3012,True,used,increases
+s4,T50 LPT outlet temp,9.0006,0.625,1.0,4051,True,used,increases
+s5,P2 fan inlet pressure,0.0,0.0,0.0,1,False,constant or near constant,
+s6,P15 bypass duct pressure,0.0014,0.106,0.61,2,False,constant or near constant,
+s7,P30 HPC outlet pressure,0.8851,-0.596,1.0,513,True,used,decreases
+s8,Nf fan speed,0.071,0.476,1.0,53,False,"weakest trend, coarse resolution, duplicates its pair",
+s9,Nc core speed,22.0829,0.444,0.71,6403,False,trend direction differs across engines,
+s10,epr engine pressure ratio,0.0,0.0,0.0,1,False,constant or near constant,
+s11,Ps30 HPC static pressure,0.2671,0.634,1.0,159,True,used,increases
+s12,phi fuel flow / Ps30,0.7376,-0.611,1.0,427,True,used,decreases
+s13,NRf corrected fan speed,0.0719,0.478,1.0,56,False,"weakest trend, coarse resolution, duplicates its pair",
+s14,NRc corrected core speed,19.0762,0.37,0.6,6078,False,trend direction differs across engines,
+s15,BPR bypass ratio,0.0375,0.589,1.0,1918,True,used,increases
+s16,farB burner fuel-air ratio,0.0,0.0,0.0,1,False,constant or near constant,
+s17,htBleed bleed enthalpy,1.5488,0.567,1.0,13,True,used,increases
+s18,Nf_dmd demanded fan speed,0.0,0.0,0.0,1,False,constant or near constant,
+s19,PCNfR_dmd demanded corrected fan speed,0.0,0.0,0.0,1,False,constant or near constant,
+s20,W31 HPT coolant bleed,0.1807,-0.584,1.0,120,True,used,decreases
+s21,W32 LPT coolant bleed,0.1083,-0.586,1.0,4745,True,used,decreases
